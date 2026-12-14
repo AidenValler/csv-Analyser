@@ -1,0 +1,51 @@
+product_name,category,brand,price_inr,stock
+Notebook Air,laptop,TechNova,45999,12
+Notebook Pro,laptop,TechNova,72999,8
+StudyBook 14,laptop,ByteWorks,32999,20
+GameBook X,laptop,ByteWorks,89999,5
+OfficeBook 15,laptop,Voltix,51999,14
+TravelBook 13,laptop,Voltix,,7
+CreatorBook 16,laptop,PixelCore,109999,4
+EverydayBook,laptop,PixelCore,38999,18
+SlimBook Plus,laptop,NeoTech,62999,
+WorkBook Max,laptop,NeoTech,79999,6
+Pocket A1,phone,TechNova,12999,35
+Pocket A2,phone,TechNova,16999,28
+Smart Mini,phone,ByteWorks,9999,42
+Smart Plus,phone,ByteWorks,21999,24
+Connect 5G,phone,Voltix,18999,30
+Connect Pro,phone,,27999,16
+Pixel One,phone,PixelCore,32999,19
+Pixel Ultra,phone,PixelCore,49999,10
+Neo Lite,phone,NeoTech,14999,38
+Neo Max,phone,NeoTech,39999,12
+USB C 20W,charger,Voltix,599,60
+USB C 30W,charger,Voltix,899,45
+FastCharge 45W,charger,TechNova,1299,32
+FastCharge 65W,charger,TechNova,1799,25
+DualPort 35W,charger,ByteWorks,999,40
+TravelCharge 25W,charger,ByteWorks,,50
+LaptopCharge 90W,charger,PixelCore,2499,18
+Wireless Pad 15W,charger,PixelCore,1499,22
+CarCharge 30W,charger,NeoTech,799,34
+MultiPort 100W,charger,NeoTech,3499,15
+Bass Buds,hearing_devices,SoundNest,1499,45
+Air Buds,hearing_devices,SoundNest,2499,30
+Studio Headphones,hearing_devices,AudioPeak,4999,14
+Wired Earphones,hearing_devices,AudioPeak,399,75
+Sport Neckband,hearing_devices,Voltix,1199,38
+Quiet Headphones,hearing_devices,Voltix,6999,
+Gaming Headset,hearing_devices,ByteWorks,2999,24
+Mini Earbuds,hearing_devices,TechNova,1999,32
+Travel Headphones,hearing_devices,,3499,17
+Wireless Earphones,hearing_devices,NeoTech,1799,40
+Compact Keyboard,keyboard,ByteWorks,1299,20
+Mechanical Keyboard,keyboard,ByteWorks,3999,12
+Wireless Mouse,mouse,Voltix,699,48
+Gaming Mouse,mouse,Voltix,1499,26
+Portable Speaker,speaker,SoundNest,2299,18
+Desk Speaker,speaker,AudioPeak,,15
+Power Bank 10000,power_bank,TechNova,1199,35
+Power Bank 20000,power_bank,NeoTech,1999,22
+Full HD Webcam,webcam,PixelCore,2499,16
+USB C Hub,,NeoTech,1799,28
